@@ -1,0 +1,5 @@
+model,trades,net,ending_equity,max_drawdown,margin_skips,stop_exits,margin_exits,weeks,zero_weeks,weeks_1_to_4
+original_long,4,-14082.5,10917.5,17425.0,278,0,1,209,206,3
+risk_limited_long,313,14897.5,39897.5,15212.5,0,275,0,209,0,209
+scheduled_benchmark,304,-6857.5,18142.5,16222.5,114,285,0,209,57,152
+extra_stop_tick,313,7422.5,32422.5,20110.0,0,278,0,209,0,209

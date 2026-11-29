@@ -1,0 +1,9 @@
+I started with a different question. Should I follow a recent move in a quiet market and go against it in a volatile one? Research on futures momentum and short-term stock reversals gave me a reason to test the idea. I chose the five-session window and the thresholds myself. [Moskowitz, Ooi and Pedersen](https://doi.org/10.1016/j.jfineco.2011.11.003) · [Nagel](https://www.nber.org/papers/w17653)
+
+First I assumed the account could afford every trade. Buying on the 282 signal dates earned an average of $180.11 per trade, compared with $80.85 on the 136 skipped dates. On those same 282 dates, buying every time earned $50,790 in total. Switching between long and short earned $8,440. That gave me a reason to keep the dates and test a simpler long-only rule.
+
+I then tested whether a $25,000 account could actually take those 282 long signals. With margin requirements in place, it took only 4 trades and lost $14,082.50, leaving $10,917.50. That balance was too low to open another ES contract on any of the remaining signal dates. I added a stop with a planned loss limit of 1% per trade and a fallback entry for weeks when the account had yet to trade. When I reran those rules over the same four years, the account took 282 signal trades and 31 fallback trades.
+
+It is important to note that 95% of the profit came from the fallback trades. It's the clear limit that undermines the signal and shows that evidence remains low.
+
+The thesis also builds on [Campbell, Grossman & Wang](https://www.nber.org/papers/w4193), who argued that a price drop on a high-volume day is more likely to be followed by a higher expected return than a drop on a low-volume day. The reason is that risk-averse market makers absorb the sellers' pressure, and the higher expected return is their pay for taking that risk. I did not measure volume but volatility as a proxy. The paper only covers drops in volatile markets, not moves in both directions.

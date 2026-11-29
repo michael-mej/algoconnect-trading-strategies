@@ -1,0 +1,5 @@
+*.dbn.zst
+*.dbn
+*.zip
+__pycache__/
+.env

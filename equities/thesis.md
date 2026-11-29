@@ -1,0 +1,9 @@
+The strategy assumes that industry trends show up in related stocks with a delay. [Menzly and Ozbas](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=989080) argue that returns of related businesses predict each other because information spreads slowly between specialized investors. The broader idea that one industry's returns may carry information about another market has also been studied in [Hong, Torous and Valkanov, *Do industries lead stock markets?*](https://www.sciencedirect.com/science/article/pii/S0304405X06001383)
+
+I chose the direction XOM → TSLA before running any simulation, so I would not pick whichever direction looked better afterwards. Exxon Mobil follows oil and gas fundamentals, while Tesla often reacts to trends and short-term news coverage. I used XOM as a proxy for real moves in the energy industry and shorted TSLA after it. I held each position for one session to limit the effect of short-lived enthusiasm in TSLA.
+
+My hypothesis is that an XOM rally signals strength in energy, and that Tesla lags when money moves toward energy. I did not test this mechanism directly, and higher energy prices could also help electric vehicles, so this is a hypothesis I tested, not an established link.
+
+[Driesprong, Jacobsen and Maat (2008), "Striking Oil: Another Puzzle?", *Journal of Financial Economics*](https://doi.org/10.1016/j.jfineco.2007.07.008), find that investors underreact to information in the price of oil, and that a rise in oil prices lowers future stock returns. I tested Apple and Nvidia separately as a second idea, since they depend less on energy prices.
+
+The signal beat the comparison and made a profit, but the margin is small. Raising costs from 0.05% to 0.10% per side turns the profit into a $1,096.08 loss. The papers support cross-industry lead-lag in general, not this specific pair, so the evidence for this trade rests on my backtest alone.
